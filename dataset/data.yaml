@@ -1,0 +1,8 @@
+path: C:/Users/abdullah/Hand_Person_Detection/dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  1: person
+  0: hand
