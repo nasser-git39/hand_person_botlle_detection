@@ -1,0 +1,6 @@
+plate
+spoon
+fork
+knife
+cup
+glass

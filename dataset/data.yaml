@@ -1,8 +1,11 @@
-path: C:/Users/abdullah/Hand_Person_Detection/dataset
-train: images/train
-val: images/val
-test: images/test
+path: C:/Users/abdullah/Hand_Person_Detection/dataset/Dataset_kitchen
+train: train/images
+val: val/images
 
 names:
-  1: person
-  0: hand
+  0: plate
+  1: spoon
+  2: fork
+  3: knife
+  4: cup
+  5: glass
